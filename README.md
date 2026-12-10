@@ -22,7 +22,7 @@ ML Builder is a local no-code AutoML app with a React frontend and a FastAPI bac
 ## Project Structure
 
 ```text
-Ml-Builder-main/
+Ml-Builder/
 |-- backend/
 |   |-- main.py               # Main FastAPI app
 |   |-- app_v2.py             # Alternate/expanded backend version
@@ -74,7 +74,7 @@ npm install
 ```bash
 cd backend
 python -m venv venv
-venv\Scripts\activate
+source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
@@ -99,14 +99,14 @@ Start the backend:
 
 ```bash
 cd backend
-venv\Scripts\activate
+source venv/bin/activate   # Windows: venv\Scripts\activate
 python -m uvicorn main:app --reload --port 8000
 ```
 
 Start the frontend in a second terminal:
 
 ```bash
-cd d:\Ml-Builder-main
+cd Ml-Builder   # repo root
 npm run dev
 ```
 
